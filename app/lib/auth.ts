@@ -1,13 +1,8 @@
 import { betterAuth } from 'better-auth'
 import { prismaAdapter } from 'better-auth/adapters/prisma'
 import { customSession } from 'better-auth/plugins'
-import { PrismaPg } from '@prisma/adapter-pg'
 
-import { PrismaClient } from '../../generated/prisma/client'
-
-const connectionString = process.env.DATABASE_URL!
-const adapter = new PrismaPg({ connectionString })
-const prisma = new PrismaClient({ adapter })
+import { prisma } from '@/app/lib/db'
 
 export const auth = betterAuth({
   baseURL: process.env.BETTER_AUTH_URL,
