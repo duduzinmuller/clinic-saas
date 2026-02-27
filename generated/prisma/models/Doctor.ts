@@ -622,6 +622,10 @@ export type DoctorUncheckedUpdateManyWithoutClinicNestedInput = {
   deleteMany?: Prisma.DoctorScalarWhereInput | Prisma.DoctorScalarWhereInput[]
 }
 
+export type NullableStringFieldUpdateOperationsInput = {
+  set?: string | null
+}
+
 export type EnumWeekDayFieldUpdateOperationsInput = {
   set?: $Enums.WeekDay
 }
